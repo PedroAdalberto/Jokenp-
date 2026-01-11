@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jokenpô</title>
+</head>
+
+<body>
+    <main>
+        <h1>Jokenpô</h1>
+        <div>
+            <button id="pedra" onclick="escolhaHumana('pedra')">&#x1F44A;&#x1F3FD</button>
+            <button id="papel" onclick="escolhaHumana('papel')">&#x1F590;&#x1F3FD</button>
+            <button id="tesoura" onclick="escolhaHumana('tesoura')">&#9996;&#127997</button>
+        </div>
+        <p id="mensagem"></p>
+
+        <p>Sua pontuação: <span id="pontuacao">0</span></p>
+        <p>Pontuação do computador: <span id="pontuacao-computador">0</span></p>
+    </main>
+</body>
+<script src="scripts.js"></script>
+
+</html>
